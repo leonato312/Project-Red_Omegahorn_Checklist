@@ -683,7 +683,7 @@ Todo lo de este apartado es específico de Kakusei Hunter Omegahorn.
 | Familias | `egolgear` · `egolgear-kakuju` · `egolgear-henishu` · `zetsu-egolgear` · `kakuzyu` · `device` |
 | Colores | **rojo** EgolGear DX · **turquesa** EgolGear SG · dorado Kakuzyu · azul Omegahorn |
 | `RANDOM_BOX_CATEGORIES` | solo `SG RANDOM BOX` |
-| Categorías | TAF · SOFTVINYL · SG MINIPLA · SG YU-DO · SG RANDOM BOX · DX SETS · DX MECHAS · DX EGOLGEAR SETS · EGOLGEAR PROMOCIONALES |
+| Categorías | TAF · SOFTVINYL · SG MINIPLA · SG YU-DO · SG RANDOM BOX · DX SETS · DX MECHAS · DX EGOLGEAR SETS · EGOLGEAR PROMOCIONALES · **COLLECTION** (mechas, desde 2026-10) · **ROPA** (Premium Bandai, desde 2026-10) |
 
 Rojo y turquesa son la identidad de la serie: el rojo de Enkaku y el Capitán, el
 turquesa del Omega Horn.
@@ -721,6 +721,39 @@ figura de vinilo de otra escala y otra línea.
 **Omegahorn (4).** Omega Horn, Omega Horn Absolute y Omega Horn Replica en DX,
 más el de Minipla en SG. El `Omega Analyzer` **no** entra: es el aparato de
 transformación, otro producto.
+
+### 7.2b Actualización del 2026-10-23: Ropa y lo oficial nuevo
+
+**Categoría nueva `ROPA/PREMIUM BANDAI`, al final del catálogo** (después de
+los promocionales; decisión del usuario, para no cargar visualmente). Es una
+ampliación propia de Omegahorn, igual que en Myth: se declara en
+`CATEGORY_ORDER`, `TOP_ORDER` y `TOP_LABEL`. Entran los 8 trajes de la serie
+(Giriko, Enkaku, Shout, Ibaru, Zetsu-Enkaku, Reiji, Baasa y Genno) con su foto
+recortada del banner oficial, un producto por personaje, **sin precio ni día**
+(`priceLabel:"N/D"`, `dateExact:false`): Premium Bandai redirige a su página
+global fuera de Japón y no pude leerlos. Las camisetas de la serie no entran
+(sin foto propia).
+
+**Línea nueva `MECHA/COLLECTION`:** los 6 PROJECT R.E.D. Collection de 14-nov
+(¥1,540 c/u, dos figuras cada uno). No son coleccionables de piezas, así que
+`contains` va vacío.
+
+**Productos nuevos con foto oficial:** DX Omegaenkaku Super Kakusei Set
+(24-oct, ¥14,630; absorbe al Kienkaku y al Enkaku sueltos, por precio:
+9,900 + 4,730), DX EgolGear Set 07 y 08 (14-nov, 4 EgolGear nuevos: Dankaku,
+Bakukaku, Hakaku, Rikaku), Soft Vinyl Zetsu-Enkaku (14-nov, ¥1,100) y
+Minipla Omegahorn 02 Set (9-dic, ¥4,400; piezas SG nuevas Zetsu-Enkaku,
+Omega Horn Absolute y Kienkaku).
+
+**Correcciones:** `dx-mecha-kienkaku` pasa de ¥9,000 a **¥9,900** (el 9,000 era
+sin impuestos) y el Minipla 01 Set al 14-sep, ya con día exacto.
+
+**No entran, por falta de foto o de dato:** GP Mejirushi Accessory (5 tipos,
+oct), GP PROJECT R.E.D. Machiboke (nov), CG EgolGear 01 de crane game (nov, 4
+tipos), las cajas sueltas de Minipla 01 (6 tipos, ¥418) y de Minipla 02 (8
+tipos, ¥550) —mismo contenido que sus sets: la auditoría lo trata como
+duplicado— y las camisetas de la serie. Bandai Toys y gashapon.jp estaban en
+mantenimiento.
 
 ### 7.3 Las decisiones cerradas, con su porqué
 
